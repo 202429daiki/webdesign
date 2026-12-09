@@ -124,7 +124,7 @@ h4{
   border-radius:10px;
   background-image:url(images/goldpanel.png);
 }
-#classic{color:both;}
+#classic{clear:both;}
 .sweets{
   width:280px;
   padding:10px;
