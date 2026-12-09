@@ -85,7 +85,7 @@ h3{
   line-height:70px;
   text-align:center;
   color:darkred;
-  background-image:(images/frame.png);
+  background-image:url(images/frame.png);
   float:left;
 }
 .margin_p{
