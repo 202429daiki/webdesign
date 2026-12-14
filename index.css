@@ -161,17 +161,17 @@ color: white;
 td{width: 600px;}
 #submit{text-align:right;}
 /* レスポンシブデザイン */
-@media screen and（max-width:979px）{
+@media screen and (max-width:979px){
 #wrap {width: 100%;}
 #Logot{
 display:block;
 margin: 5px auto;
-Tloat: none;
+float: none;
 }
 #head_meg{
 margin: 0;
 text-align: center;
-†loat: none;
+float: none;
 }
 h1{font-size:20px;}
 #head_img{
